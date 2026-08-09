@@ -31,7 +31,7 @@ body {
 .site-header {
   position: sticky;
   top: 0;
-  background: rgba(6, 10, 20, 0.45);
+  background: rgba(0, 195, 255, 0.45);
   backdrop-filter: blur(6px);
   z-index: 10;
 }
