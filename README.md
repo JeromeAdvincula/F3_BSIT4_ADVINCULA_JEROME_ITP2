@@ -1,13 +1,19 @@
-# Personal Portfolio Website
 
-A simple portfolio website with Home, About, Skills, and Contact sections.
+## Project title
+Personal website
 
-## Files
+## Name
+Adincula, Jerome
 
-- `index.html` — main portfolio page.
-- `styles.css` — styling for layout and responsive design.
-- `script.js` — navigation interaction and section highlighting.
+## Course and Section
+BSIT4-F3
 
-## Open locally
+## Project Description
+activty for IPT2
 
-Open `index.html` in your browser to view the portfolio website.
+## Technology used
+- html
+- css
+- js
+- vs code
+- git
