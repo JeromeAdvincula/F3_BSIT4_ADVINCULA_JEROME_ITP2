@@ -20,7 +20,7 @@ body {
     "Helvetica Neue",
     Arial;
   line-height: 1.5;
-  background: linear-gradient(180deg, #071025 0%, #0b1220 100%);
+  background: linear-gradient(180deg, #1f3870 0%, #0b1220 100%);
   color: var(--text);
 }
 .container {
